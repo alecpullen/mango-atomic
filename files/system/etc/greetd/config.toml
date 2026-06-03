@@ -1,0 +1,13 @@
+# files/system/etc/greetd/config.toml
+#
+# Minimal login: agreety (greetd's built-in text greeter) authenticates, then
+# launches mango directly. Good enough for first boot. Swap the command for
+# `tuigreet --cmd mango` once you've confirmed the tuigreet package, or for a
+# graphical greeter like gtkgreet later.
+
+[terminal]
+vt = 1
+
+[default_session]
+command = "agreety --cmd mango"
+user = "greeter"
